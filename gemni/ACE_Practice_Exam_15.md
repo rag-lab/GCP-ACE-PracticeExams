@@ -1,7 +1,8 @@
+ 
 Question 1
 Your manager is concerned about unexpected Google Cloud costs and wants to ensure that the project's spending absolutely never exceeds $1,000 per month. They ask you to set up a billing budget of $1,000 and configure it to automatically stop all running resources when the budget is reached. What is the most accurate way to address this request?
 A. Create a budget for $1,000 and check the "Cap billing" option in the Google Cloud Console.
-B. Explain that budgets only send alerts and do not automatically stop resources by default. You must configure a Pub/Sub trigger and a Cloud Run function to programmatically disable billing or stop resources.
+    B. Explain that budgets only send alerts and do not automatically stop resources by default. You must configure a Pub/Sub trigger and a Cloud Run function to programmatically disable billing or stop resources.
 C. Assign a hard quota limit of $1,000 on the project via the IAM & Admin Quotas page.
 D. Set the billing account to "Prepaid" mode and deposit exactly $1,000.
 
@@ -9,34 +10,34 @@ Question 2
 You have three Google Cloud projects organized under a folder named "Production", which is under the main Organization node. A user needs to view metadata for all Compute Engine instances across all three projects, but should not be able to modify them or view instances in any other folder. What is the most efficient way to grant this access?
 A. Grant the user the roles/compute.viewer role on the main Organization node.
 B. Grant the user the roles/compute.viewer role on each of the three individual projects.
-C. Grant the user the roles/compute.viewer role on the "Production" folder.
+    . Grant the user the roles/compute.viewer role on the "Production" folder.
 D. Create a custom role with compute.instances.list and attach it to the billing account.
 
 Question 3
 Your on-premises application needs to upload files to a Google Cloud Storage bucket. Security policies dictate that you cannot generate, download, or store any long-lived service account keys on the on-premises servers. How should you authenticate the on-premises application?
-A. Configure Identity-Aware Proxy (IAP) for the Cloud Storage bucket.
+ ❌ Error    A. Configure Identity-Aware Proxy (IAP) for the Cloud Storage bucket.
 B. Establish a Cloud VPN tunnel and use private Google access.
-C. Configure Workload Identity Federation to exchange your on-premises identity provider credentials for short-lived Google Cloud access tokens.
+    C. Configure Workload Identity Federation to exchange your on-premises identity provider credentials for short-lived Google Cloud access tokens.
 D. Create a short-lived service account key using the gcloud CLI and script a daily rotation.
 
 Question 4
 You need to store financial backup files that must be kept for 3 years for regulatory compliance. These files will be accessed exactly once a month to run a batch auditing script. To minimize storage and retrieval costs, which Cloud Storage class should you select?
 A. Standard
-B. Nearline
+    B. Nearline
 C. Coldline
 D. Archive
 
 Question 5
 You manage a Managed Instance Group (MIG) that runs a web application. You notice that occasionally, the application crashes and the web server returns HTTP 502 errors, but the VM instance itself remains running. The MIG does not automatically recreate these failing instances. How should you fix this?
-A. Create an application-based autohealing health check that verifies the HTTP endpoint and attach it to the MIG.
+    A. Create an application-based autohealing health check that verifies the HTTP endpoint and attach it to the MIG.
 B. Change the autoscaling policy from CPU utilization to HTTP load balancing utilization.
-C. Configure a Cloud Monitoring alert policy to restart the VM via a webhook when HTTP 502 errors spike.
+ ❌ Error    C. Configure a Cloud Monitoring alert policy to restart the VM via a webhook when HTTP 502 errors spike.
 D. Enable the instance template's preemption setting so the VMs are automatically rotated.
 
 Question 6
 Your security team requires that a new Google Kubernetes Engine (GKE) cluster be completely isolated from the public internet. The nodes must only have internal IP addresses, and the Kubernetes control plane must not be accessible from the public internet. Which configuration should you choose?
 A. Create a GKE Standard cluster and disable the "Enable HTTP Load Balancing" add-on.
-B. Create a private GKE cluster with public endpoint access disabled and define authorized networks for the master endpoint.
+    B. Create a private GKE cluster with public endpoint access disabled and define authorized networks for the master endpoint.
 C. Create a private GKE cluster with public endpoint access enabled, but restrict access using VPC firewall rules.
 D. Deploy a GKE Autopilot cluster and use Network Policies to block external ingress traffic.
 
@@ -44,34 +45,34 @@ Question 7
 You are building an IoT application that ingests thousands of temperature readings per second from sensors globally. You need a database that can handle massive, high-throughput writes at low latency and supports querying time-series data. Which database service is best suited for this workload?
 A. Cloud SQL for MySQL
 B. Cloud Spanner
-C. Cloud Bigtable
+    C. Cloud Bigtable
 D. Firestore
 
 Question 8
 You have three VPC networks: VPC-A, VPC-B, and VPC-C. You configure VPC Network Peering between VPC-A and VPC-B. You also configure VPC Network Peering between VPC-B and VPC-C. A VM in VPC-A needs to communicate with a VM in VPC-C using internal IP addresses. What will happen?
 A. The communication will succeed because VPC Peering routes are transitive by default.
-B. The communication will fail because VPC Network Peering is non-transitive. VPC-A cannot reach VPC-C through VPC-B.
+    B. The communication will fail because VPC Network Peering is non-transitive. VPC-A cannot reach VPC-C through VPC-B.
 C. The communication will succeed only if you enable custom route export and import on all peering connections.
 D. The communication will fail unless you configure a Cloud NAT gateway in VPC-B.
 
 Question 9
 You have multiple Compute Engine instances, Cloud SQL databases, and Cloud Run services running in a project. You want to view the logs generated specifically by the Cloud SQL instances in the last hour. What is the fastest way to do this in the Google Cloud Console?
 A. Go to the Cloud SQL dashboard, select a database, and click "Export Logs to CSV".
-B. Go to the Logs Explorer and use the Query builder to filter by resource.type="cloudsql_database".
+    B. Go to the Logs Explorer and use the Query builder to filter by resource.type="cloudsql_database".
 C. Go to Cloud Monitoring and create a new dashboard to visualize Cloud SQL error rates.
 D. SSH into the Cloud SQL instance and read the logs from the /var/log/ directory.
 
 Question 10
 You are creating a custom IAM role to allow a third-party vendor to manage specific resources in your project. When trying to add certain permissions to the custom role, you receive an error stating that the permission is "not supported in custom roles." What is the most likely reason for this?
-A. The permission belongs to an alpha or beta feature and has not yet been enabled for custom roles by Google.
+    A. The permission belongs to an alpha or beta feature and has not yet been enabled for custom roles by Google.
 B. You do not have the Organization Administrator role, which is required to use all permissions in custom roles.
-C. The permission is a primitive role permission (like owner) which cannot be added to custom roles.
+ ❌ Error    C. The permission is a primitive role permission (like owner) which cannot be added to custom roles.
 D. You have exceeded the quota for the maximum number of custom roles allowed in the project.
 
 Question 11
 You are designing the schema for a new Cloud Spanner database that will store user telemetry data. You decide to use a monotonically increasing integer (like an auto-incrementing ID or a timestamp) as the primary key. What is the major performance risk of this design?
 A. Spanner cannot store integer primary keys efficiently; strings are required.
-B. It will create a hotspot. Because Spanner sorts data by the primary key, all new inserts will be routed to a single node, limiting write throughput.
+    B. It will create a hotspot. Because Spanner sorts data by the primary key, all new inserts will be routed to a single node, limiting write throughput.
 C. It will cause excessive locking during read operations, slowing down analytical queries.
 D. It prevents Spanner from replicating the data across multiple regions for disaster recovery.
 
@@ -79,13 +80,13 @@ Question 12
 You need to render a large batch of 3D video frames. The rendering job distributes discrete tasks to a fleet of Compute Engine instances. If an instance is terminated unexpectedly, the task is simply placed back in the queue and picked up by another instance. Which Compute Engine pricing model should you choose to minimize costs?
 A. Sustained use discounts
 B. Committed use discounts
-C. Spot VMs (formerly Preemptible VMs)
+    C. Spot VMs (formerly Preemptible VMs)
 D. On-demand VMs
 
 Question 13
 You deployed a new revision of a Cloud Run service an hour ago. Users are now reporting critical errors, and you need to immediately revert to the previous functioning version of the code. How can you accomplish this with the least amount of downtime?
 A. Rebuild the previous Docker container image in Cloud Build and deploy it as a new Cloud Run service.
-B. Go to the Cloud Run service, click "Manage Traffic", and route 100% of the traffic back to the previous revision.
+    B. Go to the Cloud Run service, click "Manage Traffic", and route 100% of the traffic back to the previous revision.
 C. Delete the current Cloud Run service and recreate it using the old deployment YAML file.
 D. SSH into the Cloud Run container instance and manually pull the old code from your Git repository.
 
@@ -93,13 +94,13 @@ Question 14
 Your enterprise requires a highly available (99.99% SLA) encrypted connection between your on-premises data center and Google Cloud. The on-premises routers support Border Gateway Protocol (BGP). Which networking service should you configure?
 A. Dedicated Interconnect
 B. Classic VPN with static routing
-C. HA VPN
+    C. HA VPN
 D. Cloud Router with VPC Peering
 
 Question 15
 You have deployed an internal administrative web application on Compute Engine. You want to restrict access so that only employees authenticated with their Google Workspace credentials can access the application over the internet, without requiring them to connect to a corporate VPN first. Which service should you use?
 A. Cloud Armor
-B. Identity-Aware Proxy (IAP)
+    B. Identity-Aware Proxy (IAP)
 C. Cloud NAT
 D. VPC Service Controls
 
@@ -107,12 +108,12 @@ Question 16
 You want to automatically trigger a lightweight, serverless script to resize images immediately after they are uploaded to a specific Cloud Storage bucket. Which compute service is best suited for this event-driven task?
 A. App Engine Standard
 B. Compute Engine
-C. Cloud Run functions
+    C. Cloud Run functions
 D. Google Kubernetes Engine
 
 Question 17
 Your organization has strict compliance requirements mandating that all audit logs (Admin Activity and Data Access) must be retained and queryable for 5 years. Cloud Logging's default retention is not sufficient. What should you do?
-A. Create a log sink in Cloud Logging that exports all audit logs to a BigQuery dataset configured with a 5-year partition expiration.
+    A. Create a log sink in Cloud Logging that exports all audit logs to a BigQuery dataset configured with a 5-year partition expiration.
 B. Export the logs to a Cloud Storage Standard bucket and use Cloud Data Fusion to query them.
 C. Upgrade your Google Cloud support package to Premium, which automatically extends log retention to 5 years.
 D. Use Cloud Scheduler to run a daily script that downloads logs to your on-premises servers.
@@ -120,28 +121,28 @@ D. Use Cloud Scheduler to run a daily script that downloads logs to your on-prem
 Question 18
 You are working on your local machine and need to switch your Google Cloud CLI environment from a "development" project and user account to a "production" project and different user account. You want to be able to easily switch back and forth in the future. What should you do?
 A. Run gcloud init every time you want to switch projects.
-B. Use gcloud config configurations create to create separate configuration profiles, and use gcloud config configurations activate to switch between them.
+    B. Use gcloud config configurations create to create separate configuration profiles, and use gcloud config configurations activate to switch between them.
 C. Delete your local ~/.config/gcloud directory and re-authenticate.
 D. Set the GOOGLE_APPLICATION_CREDENTIALS environment variable to point to the desired project's service account key.
 
 Question 19
 You are migrating a standard, non-containerized LAMP stack (Linux, Apache, MySQL, PHP) running on a single on-premises VMware virtual machine to Google Cloud. You want a fast, lift-and-shift migration with minimal refactoring. Which Google Cloud service should you use?
 A. Migrate to Containers (m2c)
-B. Migrate for Compute Engine
+    B. Migrate for Compute Engine
 C. Cloud Build
 D. Database Migration Service
 
 Question 20
 Your application running in a GKE cluster needs to access an external API that requires a sensitive API key. What is the most secure and Kubernetes-native way to store and inject this API key into your Pods?
 A. Hardcode the API key in the Dockerfile as an environment variable before building the image.
-B. Store the API key in a Kubernetes Secret object and mount it into the Pod as an environment variable or volume.
+    B. Store the API key in a Kubernetes Secret object and mount it into the Pod as an environment variable or volume.
 C. Store the API key in a Cloud Storage bucket and grant the Pod's service account access to download it.
 D. Add the API key directly to the Pod specification YAML file.
 
 Question 21
 You are assigning IAM roles to a new team member. You notice there are roles like roles/viewer and roles/editor, as well as roles like roles/compute.viewer. Why is it generally recommended by Google Cloud to use predefined roles (like roles/compute.viewer) instead of primitive roles (like roles/viewer)?
 A. Primitive roles cost more money to attach to users.
-B. Predefined roles adhere better to the principle of least privilege, providing granular access to specific services rather than broad access across the entire project.
+    B. Predefined roles adhere better to the principle of least privilege, providing granular access to specific services rather than broad access across the entire project.
 C. Primitive roles can only be granted at the Organization level, not the Project level.
 D. Predefined roles are automatically updated to include new permissions, whereas primitive roles never change.
 
@@ -149,55 +150,55 @@ Question 22
 You are designing a web service that will experience unpredictable, massive spikes in traffic, followed by long periods of zero traffic. You want to pay absolutely nothing when the service is idle. The application is packaged in a stateless Docker container. Which service is the best fit?
 A. Compute Engine with an Autoscaler
 B. GKE Standard
-C. Cloud Run
+    C. Cloud Run
 D. App Engine Flexible
 
 Question 23
 You are trying to connect to a Linux Compute Engine instance using the "SSH-in-browser" button in the Google Cloud Console. The instance has no external IP address, and the connection keeps timing out. You have verified that Identity-Aware Proxy (IAP) TCP forwarding is enabled and configured correctly. What is the most likely cause of the issue?
-A. The instance's service account does not have the roles/compute.osAdminLogin role.
-B. There is no VPC firewall rule allowing ingress traffic on TCP port 22 from the IAP IP range 35.235.240.0/20.
+ ❌ Error    A. The instance's service account does not have the roles/compute.osAdminLogin role.
+    B. There is no VPC firewall rule allowing ingress traffic on TCP port 22 from the IAP IP range 35.235.240.0/20.
 C. You have not generated a local SSH key pair on your workstation.
 D. The Compute Engine API is disabled in the project.
 
 Question 24
 Your organization has an internal application running on Compute Engine. You want the application to be accessible to other VMs within your VPC network via the domain name internal-app.mycompany.local. You do not want this domain to be resolvable from the public internet. What should you configure?
 A. A Cloud DNS public zone
-B. A Cloud DNS private zone
+    B. A Cloud DNS private zone
 C. A static route in the VPC network
 D. A Cloud NAT gateway
 
 Question 25
 You have configured an external Application Load Balancer to route traffic to a Managed Instance Group of web servers. You want to route all requests with the path /video/* to a different backend bucket in Cloud Storage. Where do you configure this routing rule?
 A. In the Frontend configuration of the load balancer.
-B. In the URL Map of the load balancer.
+    B. In the URL Map of the load balancer.
 C. In the Backend Service configuration.
 D. In the VPC Firewall rules.
 
 Question 26
 A developer accidentally deleted a critical row in a Cloud SQL for MySQL database 30 minutes ago. You need to restore the database using Point-in-Time Recovery (PITR) to a state immediately before the deletion. What prerequisite must have been enabled on the database prior to the deletion for PITR to work?
 A. High Availability (HA) must be enabled.
-B. Automated backups and binary logging must be enabled.
+    B. Automated backups and binary logging must be enabled.
 C. The database must be configured with a read replica.
 D. Query Insights must be enabled.
 
 Question 27
 You are deploying a web application to App Engine. Your application requires a custom Linux operating system package to be installed, and you need the application to write temporary files to a persistent local disk. Which App Engine environment should you choose?
 A. App Engine Standard
-B. App Engine Flexible
+    B. App Engine Flexible
 C. App Engine Classic
-D. Neither; App Engine does not support these requirements. Cloud Run must be used.
+❌ Error    D. Neither; App Engine does not support these requirements. Cloud Run must be used.
 
 Question 28
 You have set a billing budget of $500 for a project. The budget is configured to trigger an email alert at 50%, 90%, and 100% of the budget amount. Due to a misconfigured autoscaler, your compute costs spike rapidly overnight. What happens when the cost reaches $501?
 A. Google Cloud automatically suspends the billing account to prevent further charges.
-B. The project's resources continue to run and incur charges, but an alert email is sent to the billing administrators.
-C. All Compute Engine instances are automatically shut down, but storage data is retained.
+    B. The project's resources continue to run and incur charges, but an alert email is sent to the billing administrators.
+ ❌ Error    C. All Compute Engine instances are automatically shut down, but storage data is retained.
 D. You are charged exactly $500, and the remaining $1 is forgiven by Google Cloud.
 
 Question 29
 Your security team is auditing a project and needs to see a log of every time an administrator modifies an IAM policy or changes a firewall rule. Which Cloud Audit Logs stream contains this specific information?
 A. Data Access audit logs
-B. Admin Activity audit logs
+    B. Admin Activity audit logs
 C. System Event audit logs
 D. Policy Denied audit logs
 
@@ -206,7 +207,7 @@ You have a 500 GB zonal persistent disk attached to a Linux Compute Engine insta
 A. You cannot resize a disk while the VM is running. You must stop the VM, edit the disk size, and restart.
 B. Snapshot the disk, create a new 1 TB disk from the snapshot, detach the old disk, and attach the new one.
 C. Go to the Disks page, edit the disk, and change the size to 1 TB. The Linux OS will automatically detect and format the new space immediately.
-D. Go to the Disks page, edit the disk, and change the size to 1 TB. Then, SSH into the instance and run file system commands (like resize2fs or xfs_growfs) to expand the file system into the newly provisioned space.
+    D. Go to the Disks page, edit the disk, and change the size to 1 TB. Then, SSH into the instance and run file system commands (like resize2fs or xfs_growfs) to expand the file system into the newly provisioned space.
 
 Answer Key and Explanations
 Question 1

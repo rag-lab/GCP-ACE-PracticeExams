@@ -6,7 +6,7 @@
 Your company has just created a new Google Cloud account. Management wants to ensure that they are immediately notified if the monthly spending across all projects exceeds $2,000. What is the Google Cloud best practice for setting this up?
 
 A. Create a custom metric in Cloud Monitoring to track billing and set an alert policy to trigger at $2,000.
-B. Create a budget in the Google Cloud Billing console and set an alert threshold at 100% of the $2,000 budget.
+    B. Create a budget in the Google Cloud Billing console and set an alert threshold at 100% of the $2,000 budget.
 C. Write a Cloud Function that checks the Billing Export in BigQuery daily and sends an email if the cost exceeds $2,000.
 D. Set a project quota limit of $2,000 to automatically shut down services when the limit is reached.
 
@@ -14,14 +14,14 @@ D. Set a project quota limit of $2,000 to automatically shut down services when 
 You are tasked with designing the resource hierarchy for a large enterprise. They have multiple departments (e.g., HR, Engineering, Finance), and each department has multiple isolated environments (Development, Staging, Production). You want to ensure that IAM policies and organizational constraints can be applied efficiently. Which hierarchy is the most appropriate?
 
 A. Organization > Projects (one per department) > Folders (one per environment)
-B. Organization > Folders (one per department) > Projects (one per environment)
-C. Organization > Folders (one per department) > Folders (one per environment) > Projects
+❌ Error       B. Organization > Folders (one per department) > Projects (one per environment)
+    C. Organization > Folders (one per department) > Folders (one per environment) > Projects
 D. Organization > Projects (one per environment) > Folders (one per department)
 
 ### Question 3
 You have been working on your local workstation using the Google Cloud CLI (`gcloud`). You want to deploy a new Compute Engine virtual machine to the `us-west1-b` zone, but you do not want to type the `--zone` flag every time you run a `gcloud compute` command. How can you set the default zone for your active configuration?
 
-A. `gcloud config set compute/zone us-west1-b`
+    A. `gcloud config set compute/zone us-west1-b`
 B. `gcloud compute project-info add-metadata --metadata google-compute-default-zone=us-west1-b`
 C. `export GCLOUD_DEFAULT_ZONE=us-west1-b`
 D. `gcloud init --zone=us-west1-b`
@@ -32,14 +32,14 @@ A new developer has joined your team. They need the ability to view all Compute 
 A. `roles/viewer`
 B. `roles/compute.networkViewer`
 C. `roles/browser`
-D. `roles/compute.viewer`
+    D. `roles/compute.viewer`
 
 ### Question 5
 You are planning a migration of an on-premises web application to Google Cloud. The application will require three Compute Engine e2-standard-4 instances running 24/7, a 500 GB Cloud SQL database, and approximately 1 TB of outbound network traffic per month. You need to estimate the monthly cost of this architecture before getting approval. Which tool should you use?
 
 A. Google Cloud Billing Export
 B. Cost Table report in the Billing Console
-C. Google Cloud Pricing Calculator
+    C. Google Cloud Pricing Calculator
 D. Compute Engine Recommender
 
 ### Question 6
@@ -47,7 +47,7 @@ Your IoT application ingests thousands of temperature readings per second from s
 
 A. Cloud SQL
 B. Cloud Spanner
-C. Cloud Bigtable
+    C. Cloud Bigtable
 D. Firestore
 
 ### Question 7
@@ -56,12 +56,12 @@ You have a Docker container image for a stateless Node.js microservice. The serv
 A. Compute Engine
 B. Google Kubernetes Engine (GKE)
 C. App Engine Standard
-D. Cloud Run
+    D. Cloud Run
 
 ### Question 8
 Your organization has 15 different Google Cloud projects managed by different teams. All of these projects need to securely connect back to your on-premises data center via a single, centralized Cloud Interconnect connection. You want your central network security team to manage the subnets, routes, and firewalls, while allowing the individual teams to create and manage their own VMs in their respective projects. What architecture should you implement?
 
-A. Create a Shared VPC in a central "Host" project and attach the 15 projects as "Service" projects.
+    A. Create a Shared VPC in a central "Host" project and attach the 15 projects as "Service" projects.
 B. Implement VPC Network Peering between all 15 projects in a full-mesh topology.
 C. Create a Cloud VPN tunnel from each of the 15 projects directly to the on-premises network.
 D. Use Cloud NAT in each project to route traffic back to the on-premises network.
@@ -72,13 +72,13 @@ Your company is legally required to keep backup copies of financial records for 
 A. Standard Storage
 B. Nearline Storage
 C. Coldline Storage
-D. Archive Storage
+    D. Archive Storage
 
 ### Question 10
 Your data analytics team needs to run an in-memory database caching application on Compute Engine. The application requires 1.4 TB of RAM and a moderate amount of CPU power. Which machine family should you provision?
 
 A. Compute-optimized (C2)
-B. Memory-optimized (M2)
+    B. Memory-optimized (M2)
 C. General-purpose (E2)
 D. Accelerator-optimized (A2)
 
@@ -86,15 +86,15 @@ D. Accelerator-optimized (A2)
 You are deploying a mission-critical microservices architecture to Google Kubernetes Engine (GKE). You must ensure that the cluster control plane and the worker nodes are highly available and resilient to the failure of a single Google Cloud zone. How should you create the cluster?
 
 A. Create a zonal cluster and enable the Cluster Autoscaler.
-B. Create a regional cluster.
+    B. Create a regional cluster.
 C. Create a zonal cluster and use a multi-zonal node pool.
-D. Deploy two separate zonal clusters and put an External Application Load Balancer in front of them.
+❌ Error       D. Deploy two separate zonal clusters and put an External Application Load Balancer in front of them.
 
 ### Question 12
 You have a large directory of files on your local on-premises server at `/data/backups/`. You need to upload this entire directory structure, including all nested folders and files, to a Cloud Storage bucket named `gs://my-company-backups`. Which command should you use?
 
 A. `gcloud storage cp /data/backups/* gs://my-company-backups/`
-B. `gcloud storage cp --recursive /data/backups/ gs://my-company-backups/`
+    B. `gcloud storage cp --recursive /data/backups/ gs://my-company-backups/`
 C. `gcloud storage mv /data/backups/ gs://my-company-backups/`
 D. `gcloud storage sync /data/backups/ gs://my-company-backups/`
 
@@ -103,14 +103,14 @@ You are managing infrastructure as code using Terraform. You have made several c
 
 A. `terraform plan`
 B. `terraform validate`
-C. `terraform apply`
+    C. `terraform apply`
 D. `terraform init`
 
 ### Question 14
 You manage a stateless application running on a Compute Engine Managed Instance Group (MIG). You need to deploy a new version of the application (a new instance template) to the MIG without causing any downtime for your users. What feature should you use?
 
 A. Start an autohealing process.
-B. Trigger a Rolling Update on the MIG.
+    B. Trigger a Rolling Update on the MIG.
 C. Delete the MIG and recreate it with the new template.
 D. SSH into each instance and update the application manually.
 
@@ -120,21 +120,21 @@ You have finished developing a Python application locally and want to deploy it 
 A. `gcloud run deploy`
 B. `gcloud app create`
 C. `gcloud compute instances deploy`
-D. `gcloud app deploy`
+    D. `gcloud app deploy`
 
 ### Question 16
 You are configuring a Cloud SQL for PostgreSQL database for a production workload. To meet Service Level Agreement (SLA) requirements, the database must remain available even if an entire Google Cloud zone experiences an outage. Which configuration option must you select during database creation?
 
 A. Enable point-in-time recovery.
 B. Create a cross-region read replica.
-C. Enable High Availability (Regional).
+    C. Enable High Availability (Regional).
 D. Increase the automated backup retention period.
 
 ### Question 17
 You have created a custom Virtual Private Cloud (VPC) network and deployed a Compute Engine instance into it. The instance does not have an external IP address. The instance needs to download software updates directly from standard public internet repositories. What is the most secure and cloud-native way to provide this outbound internet access?
 
 A. Assign an ephemeral external IP address to the instance.
-B. Configure a Cloud NAT gateway for the VPC subnet.
+    B. Configure a Cloud NAT gateway for the VPC subnet.
 C. Deploy an Identity-Aware Proxy (IAP) connector.
 D. Create an egress firewall rule allowing traffic to `0.0.0.0/0` on port 443.
 
@@ -143,7 +143,7 @@ Your architecture involves a front-end web application that accepts user image u
 
 A. Cloud SQL
 B. Cloud Load Balancing
-C. Pub/Sub
+    C. Pub/Sub
 D. Cloud Router
 
 ### Question 19
@@ -151,13 +151,13 @@ Users are complaining that your web application is slow. The application is host
 
 A. Cloud Logging -> Logs Explorer
 B. Cloud Trace
-C. Compute Engine -> VM instances -> Observability tab (Metrics)
+    C. Compute Engine -> VM instances -> Observability tab (Metrics)
 D. Security Command Center
 
 ### Question 20
 You have a custom Java application running on a Compute Engine VM instance. The application writes its custom debug logs to a local file at `/var/log/myapp.log`. You want to be able to search and analyze these logs centrally in the Google Cloud Console. What must you do?
 
-A. Install the Ops Agent on the VM and configure it to read `/var/log/myapp.log`.
+    A. Install the Ops Agent on the VM and configure it to read `/var/log/myapp.log`.
 B. Grant the VM's service account the `roles/logging.logWriter` role.
 C. Write a cron job that uses `gcloud logging write` to push the logs every minute.
 D. Change the application code to write logs directly to `/dev/stdout`.
@@ -167,14 +167,14 @@ You are troubleshooting a microservice running on Google Kubernetes Engine (GKE)
 
 A. `kubectl describe pod auth-service-pod`
 B. `kubectl logs auth-service-pod`
-C. `kubectl logs auth-service-pod --previous`
-D. `kubectl exec -it auth-service-pod -- tail -f /var/log/messages`
+    C. `kubectl logs auth-service-pod --previous`
+❌ Error       D. `kubectl exec -it auth-service-pod -- tail -f /var/log/messages`
 
 ### Question 22
 You recently deployed a new Compute Engine VM instance with an external IP address to act as a web server on port 80. The web server process is running, but when you type the external IP address into your browser, the connection times out. What is the most likely cause of this issue?
 
 A. The VM requires a Cloud NAT gateway to receive inbound traffic.
-B. You have not created an ingress firewall rule allowing TCP port 80 traffic.
+    B. You have not created an ingress firewall rule allowing TCP port 80 traffic.
 C. The project quota for external IP addresses has been exceeded.
 D. Identity-Aware Proxy (IAP) is blocking the unauthenticated request.
 
@@ -183,21 +183,21 @@ You have a Cloud Storage bucket used to store temporary batch processing files. 
 
 A. Create a Cloud Function that runs daily and deletes files older than 30 days.
 B. Use a Cloud Scheduler cron job to run a `gcloud storage rm` script every day.
-C. Configure an Object Lifecycle Management policy on the bucket to delete objects older than 30 days.
+    C. Configure an Object Lifecycle Management policy on the bucket to delete objects older than 30 days.
 D. Manually delete the files from the Cloud Console once a month.
 
 ### Question 24
 You have a new version (v2) of your App Engine application that you want to test in production. However, you only want 5% of your user traffic to be directed to this new version, while 95% remains on the stable version (v1). Which command should you use?
 
-A. `gcloud app deploy --version=v2 --traffic-split=5`
-B. `gcloud app services set-traffic --splits v1=.95,v2=.05`
+❌ Error       A. `gcloud app deploy --version=v2 --traffic-split=5`
+    B. `gcloud app services set-traffic --splits v1=.95,v2=.05`
 C. `gcloud app versions migrate v2 --percent=5`
 D. `gcloud run services update --traffic v1=95,v2=5`
 
 ### Question 25
 You have an application running on a Compute Engine VM. The application needs to read files from a highly restricted Cloud Storage bucket within the same project. Following the principle of least privilege, how should you grant the VM access to the bucket?
 
-A. Create a Service Account, grant it the `roles/storage.objectViewer` role on the bucket, and attach the Service Account to the VM.
+    A. Create a Service Account, grant it the `roles/storage.objectViewer` role on the bucket, and attach the Service Account to the VM.
 B. Generate a Service Account key, download the JSON file to the VM, and set the `GOOGLE_APPLICATION_CREDENTIALS` environment variable.
 C. Grant the default Compute Engine service account the `roles/storage.admin` role.
 D. Make the Cloud Storage bucket publicly readable so the VM can access it via HTTP.
@@ -206,7 +206,7 @@ D. Make the Cloud Storage bucket publicly readable so the VM can access it via H
 Your security compliance team has mandated that a specific Cloud Storage bucket containing sensitive Personally Identifiable Information (PII) must never be accidentally exposed to the public, even if an administrator incorrectly applies a public Access Control List (ACL) to an individual object. How can you enforce this?
 
 A. Encrypt the bucket with Customer-Managed Encryption Keys (CMEK).
-B. Enable Uniform Bucket-Level Access and ensure Public Access Prevention is enforced.
+    B. Enable Uniform Bucket-Level Access and ensure Public Access Prevention is enforced.
 C. Remove the `roles/storage.admin` role from all users.
 D. Configure VPC Service Controls to restrict API access.
 
@@ -215,7 +215,7 @@ You need to grant a contractor the ability to start and stop Compute Engine inst
 
 A. Grant the contractor the `roles/compute.instanceAdmin.v1` role, as it is the closest fit.
 B. Grant the contractor the `roles/editor` role but send them an email asking them not to delete anything.
-C. Create a Custom IAM Role containing only the `compute.instances.start` and `compute.instances.stop` permissions, and grant it to the contractor.
+    C. Create a Custom IAM Role containing only the `compute.instances.start` and `compute.instances.stop` permissions, and grant it to the contractor.
 D. Add the contractor to a Google Group and restrict the group's quota to 0 instances.
 
 ### Question 28
@@ -223,14 +223,14 @@ You have a single Virtual Private Cloud (VPC) network. You have a group of "Web"
 
 A. Create a firewall rule allowing TCP 5432 and specify the individual IP addresses of the Web VMs in the source filter.
 B. Create a separate VPC for the Database VMs and connect them using VPC Peering.
-C. Apply a network tag (e.g., `web`) to the Web VMs, a tag (e.g., `db`) to the Database VMs, and create an ingress firewall rule on the `db` tag allowing traffic from the `web` source tag on TCP 5432.
+    C. Apply a network tag (e.g., `web`) to the Web VMs, a tag (e.g., `db`) to the Database VMs, and create an ingress firewall rule on the `db` tag allowing traffic from the `web` source tag on TCP 5432.
 D. Use Cloud NAT to translate the Web VMs' IPs to a single IP, and allow that single IP in the Database firewall.
 
 ### Question 29
 A production Compute Engine instance was unexpectedly deleted yesterday. You need to find out exactly which user account initiated the deletion. Where should you look in the Google Cloud Console?
 
 A. Cloud Logging -> Data Access audit logs
-B. Cloud Logging -> Admin Activity audit logs
+    B. Cloud Logging -> Admin Activity audit logs
 C. Security Command Center -> Findings
 D. Compute Engine -> VM instances -> Deleted Instances tab
 
@@ -238,7 +238,7 @@ D. Compute Engine -> VM instances -> Deleted Instances tab
 Your company has an internal web application deployed on App Engine. The application should only be accessible to your employees who are logged in with their corporate Google Workspace accounts. You do not want to set up a VPN or force users to connect to the corporate network to access it. Which Google Cloud service easily fulfills this requirement?
 
 A. Cloud VPN
-B. Identity-Aware Proxy (IAP)
+    B. Identity-Aware Proxy (IAP)
 C. Cloud Armor
 D. VPC Service Controls
 

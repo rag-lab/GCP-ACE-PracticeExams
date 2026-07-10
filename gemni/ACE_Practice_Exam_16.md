@@ -4,7 +4,7 @@
 Your security team has mandated that no developer should be able to assign external IP addresses to Compute Engine virtual machines in the "development" folder, regardless of the permissions they hold at the project level. How should you enforce this requirement?
 
 A. Create an IAM policy on the folder to remove the Compute Network Admin role.
-B. Create an Organization Policy on the "development" folder setting the `constraints/compute.vmExternalIpAccess` constraint to deny all.
+    B. Create an Organization Policy on the "development" folder setting the `constraints/compute.vmExternalIpAccess` constraint to deny all.
 C. Create a VPC firewall rule blocking port 80 and 443 egress traffic for the development subnet.
 D. Remove the default route to the internet gateway from the VPC network used in the development folder.
 
@@ -13,14 +13,14 @@ Your finance team wants to receive an email notification if the monthly infrastr
 
 A. Create a billing export to BigQuery, write a scheduled query to check the cost, and trigger a Pub/Sub alert.
 B. Create a Cloud Monitoring alert using the default billing metrics.
-C. Create a budget in Cloud Billing, link it to the specific project, and set threshold rules to alert billing administrators.
+    C. Create a budget in Cloud Billing, link it to the specific project, and set threshold rules to alert billing administrators.
 D. Use Cloud Asset Inventory to monitor the deployed resources and estimate their hourly run rate.
 
 ## Question 3
 You are managing users via Cloud Identity. A team of data scientists needs to run queries and read dataset contents in BigQuery for a specific project. Following the principle of least privilege, they must not be able to create, update, or delete datasets or tables. Which Identity and Access Management (IAM) roles should you grant to the team's group at the project level?
 
 A. `roles/bigquery.admin`
-B. `roles/bigquery.user` and `roles/bigquery.dataViewer`
+    B. `roles/bigquery.user` and `roles/bigquery.dataViewer`
 C. `roles/bigquery.dataEditor`
 D. `roles/viewer`
 
@@ -28,14 +28,14 @@ D. `roles/viewer`
 Your company manages hundreds of Google Cloud projects. The security team needs an automated, scalable way to search across the entire organization to identify any Cloud Storage buckets that are publicly accessible (e.g., where the member `allUsers` has access). Which approach should you choose?
 
 A. Write a bash script that iterates through all projects using `gcloud projects list` and `gcloud storage buckets list`.
-B. Export Cloud Logging to BigQuery and query for bucket creation events that include public access policies.
-C. Use Cloud Asset Inventory to search for IAM policies across the organization where the member is `allUsers`.
+❌ Error     B. Export Cloud Logging to BigQuery and query for bucket creation events that include public access policies.
+    C. Use Cloud Asset Inventory to search for IAM policies across the organization where the member is `allUsers`.
 D. Use Google Cloud Directory Sync to audit access logs.
 
 ## Question 5
 You are attempting to deploy 50 `n2-standard-4` Compute Engine instances in the `us-central1` region. The deployment fails with a `QUOTA_EXCEEDED` error. What should you do to resolve this issue?
 
-A. Navigate to the Quotas page in IAM & Admin, find the Compute Engine N2 CPU quota for `us-central1`, and submit a quota increase request.
+    A. Navigate to the Quotas page in IAM & Admin, find the Compute Engine N2 CPU quota for `us-central1`, and submit a quota increase request.
 B. Upgrade your Google Cloud Support plan to Premium.
 C. Change the machine type to `e2-standard-4` to bypass the quota limitation.
 D. Disable and re-enable the Compute Engine API to reset your regional limits.
@@ -44,7 +44,7 @@ D. Disable and re-enable the Compute Engine API to reset your regional limits.
 You are designing a globally distributed application and need to verify which Google Cloud regions currently support Cloud Spanner and Cloud Run functions before finalizing your architecture. What is the most reliable and immediate way to find this information?
 
 A. Attempt to create the resources using `gcloud` and specify random regions until it succeeds.
-B. Check the official Google Cloud "Products available by location" documentation page.
+    B. Check the official Google Cloud "Products available by location" documentation page.
 C. Submit a Google Cloud Support ticket asking for the available regions.
 D. Look at the Cloud Asset Inventory dashboard.
 
@@ -53,37 +53,37 @@ You have developed a stateless, containerized web application written in Go. The
 
 A. Compute Engine with a Managed Instance Group (MIG)
 B. Google Kubernetes Engine (GKE) Autopilot
-C. Cloud Run
+    C. Cloud Run
 D. Cloud Run functions
 
 ## Question 8
 You are migrating a monolithic, high-performance database to Compute Engine. The database requires extremely high IOPS and throughput. You also need the flexibility to dynamically tune and decouple the storage performance from the VM's compute shape (vCPUs and memory). Which block storage option is best suited for this workload?
 
-A. Zonal Persistent Disk (pd-ssd)
+ ❌ Error    A. Zonal Persistent Disk (pd-ssd)
 B. Regional Persistent Disk (pd-balanced)
-C. Google Cloud Hyperdisk Extreme
+    C. Google Cloud Hyperdisk Extreme
 D. Cloud Storage Standard
 
 ## Question 9
 You need to create an autoscaled group of Compute Engine instances that will host a stateless frontend application. You must ensure that all new instances are created with identical OS images, machine types, and labels. What must you create first?
 
 A. A target pool
-B. An instance template
+    B. An instance template
 C. A regional persistent disk
 D. A load balancer backend service
 
 ## Question 10
 Your development team wants to deploy multiple containerized microservices to Kubernetes. They want to focus entirely on their workloads and do not want to manage node pools, perform VM upgrades, or calculate cluster capacity. They only want to pay for the Pod resources (CPU, memory, and ephemeral storage) they actually request. Which deployment option should you choose?
 
-A. Deploy a GKE Standard cluster with node auto-provisioning enabled.
-B. Deploy a GKE Autopilot cluster.
+❌ Error     A. Deploy a GKE Standard cluster with node auto-provisioning enabled.
+    B. Deploy a GKE Autopilot cluster.
 C. Deploy a private GKE Standard cluster in a custom mode VPC.
 D. Deploy the containers to a Compute Engine Managed Instance Group.
 
 ## Question 11
 You want to automatically trigger a containerized application every time a new image file is uploaded to a specific Cloud Storage bucket. The processing application can take up to 30 minutes to process a single image. You want to implement this using modern, serverless event-driven architecture on Google Cloud. What should you do?
 
-A. Configure an Eventarc trigger with Cloud Storage as the event provider and a Cloud Run service as the destination.
+    A. Configure an Eventarc trigger with Cloud Storage as the event provider and a Cloud Run service as the destination.
 B. Write a bash script on a Compute Engine VM that polls the bucket every minute using the Google Cloud CLI.
 C. Use Cloud Scheduler to call a Cloud Run function every minute to check the bucket for new files.
 D. Configure the Cloud Storage bucket to export logs directly to the application endpoint.
@@ -94,13 +94,13 @@ You are storing financial compliance records that must be retained for 7 years. 
 A. Standard Storage
 B. Nearline Storage
 C. Coldline Storage
-D. Archive Storage
+    D. Archive Storage
 
 ## Question 13
 You are designing a global e-commerce application. You need a relational database that provides strong consistency, supports horizontal scalability across multiple geographical regions, and offers high availability with zero downtime for schema changes. Which database service is the best fit?
 
 A. Cloud SQL for MySQL
-B. Cloud Spanner
+    B. Cloud Spanner
 C. BigQuery
 D. Firestore
 
@@ -108,23 +108,23 @@ D. Firestore
 Your security team wants to implement advanced network security controls for your Google Cloud environment. They want to define firewall policies centrally and apply them based on identity and organizational hierarchy (like Secure Tags) rather than just traditional network IP addresses or network tags. Which service should you configure?
 
 A. VPC firewall rules
-B. Cloud Next Generation Firewall (Cloud NGFW) policies
+    B. Cloud Next Generation Firewall (Cloud NGFW) policies
 C. VPC Service Controls
 D. Google Cloud Armor
 
 ## Question 15
 Your operations team manages all application deployments using Kubernetes YAML manifests and `kubectl`. They now want to provision and manage Google Cloud infrastructure (such as Cloud Storage buckets, Cloud SQL instances, and IAM policies) using the exact same Kubernetes-native workflow. Which tool should you implement?
 
-A. Terraform
-B. Config Connector
+❌ Error     A. Terraform
+    B. Config Connector
 C. Google Cloud Deployment Manager
 D. Application Design Center
 
 ## Question 16
 You are planning to perform a major OS upgrade on a critical Compute Engine virtual machine. You want a reliable and fast way to restore the VM to its exact current state, including the operating system and data, in case the upgrade fails. What should you do?
 
-A. Take a standard snapshot of the VM's boot disk before starting the upgrade.
-B. Export the boot disk to a Cloud Storage Archive bucket.
+    A. Take a standard snapshot of the VM's boot disk before starting the upgrade.
+❌ Error     B. Export the boot disk to a Cloud Storage Archive bucket.
 C. Stop the VM and copy the files to another VM via SSH.
 D. Enable OS Login on the VM.
 
@@ -133,14 +133,14 @@ You have a GKE Standard cluster running a high-traffic web application. Traffic 
 
 A. Cluster Autoscaler
 B. Vertical Pod Autoscaler (VPA)
-C. Horizontal Pod Autoscaler (HPA)
+    C. Horizontal Pod Autoscaler (HPA)
 D. Node Auto-Provisioning (NAP)
 
 ## Question 18
 You are deploying a new version of a critical Cloud Run application (Revision 2). You want to perform a canary deployment, routing exactly 10% of incoming user traffic to Revision 2 while keeping 90% of the traffic on the stable Revision 1. How should you accomplish this?
 
 A. Deploy Revision 2 to a different Google Cloud region and use a Global External Application Load Balancer to split traffic based on geographic origin.
-B. Use the Google Cloud Console or CLI to update the Cloud Run service traffic splitting parameters, allocating 90% to Revision 1 and 10% to Revision 2.
+    B. Use the Google Cloud Console or CLI to update the Cloud Run service traffic splitting parameters, allocating 90% to Revision 1 and 10% to Revision 2.
 C. Create a second Cloud Run service and configure Cloud DNS weighted routing to split the traffic.
 D. Update the `Dockerfile` of the application to programmatically handle and split incoming traffic.
 
@@ -149,7 +149,7 @@ You have a Cloud Storage bucket used for daily database backups. Backups older t
 
 A. Create an Eventarc trigger that calls a Cloud Run function daily to move and delete objects.
 B. Run the `gcloud storage` CLI in a bash script scheduled via cron on a Compute Engine VM.
-C. Configure Object Lifecycle Management rules on the bucket to `SetStorageClass` to Archive after 30 days and `Delete` after 365 days.
+    C. Configure Object Lifecycle Management rules on the bucket to `SetStorageClass` to Archive after 30 days and `Delete` after 365 days.
 D. Export the data to BigQuery and partition the table by date to auto-expire rows.
 
 ## Question 20
@@ -157,21 +157,21 @@ You manage a Cloud SQL for PostgreSQL instance. Yesterday at 2:00 PM, a junior d
 
 A. Restore the database from the automated daily backup taken the previous night.
 B. Export a SQL dump using `pg_dump` and import it into a new instance.
-C. Perform a point-in-time recovery (PITR) to 1:55 PM.
+    C. Perform a point-in-time recovery (PITR) to 1:55 PM.
 D. Create a read replica of the instance and promote it to the primary instance.
 
 ## Question 21
 You have deployed an application behind an External Application Load Balancer. You want to map your custom domain, `www.example-company.com`, to the static external IP address of the load balancer. Which Google Cloud service should you use to create and manage your domain's authoritative zone and DNS records?
 
 A. Cloud Domains
-B. Cloud DNS
+    B. Cloud DNS
 C. Cloud NAT
 D. Identity-Aware Proxy (IAP)
 
 ## Question 22
 Your custom application writes a specific error message, `"CRITICAL: DB_CONNECTION_FAILED"`, to its standard output logs whenever it loses connection to the database. These logs are ingested into Cloud Logging. You want to receive an email alert if this error occurs more than 5 times in a 10-minute window. What should you do?
 
-A. Create a log-based metric in Cloud Logging for the specific string, and then create a Cloud Monitoring alert policy based on that metric.
+    A. Create a log-based metric in Cloud Logging for the specific string, and then create a Cloud Monitoring alert policy based on that metric.
 B. Create a Cloud Monitoring Uptime Check for the application's health endpoint.
 C. Export the logs to BigQuery and write a scheduled query that sends an email using a custom Apps Script.
 D. Monitor the Personalized Service Health dashboard periodically for database outages.
@@ -179,7 +179,7 @@ D. Monitor the Personalized Service Health dashboard periodically for database o
 ## Question 23
 Your security team requires that all VPC Flow Logs and Cloud Audit Logs be retained for 3 years for compliance reasons. The default retention period in Cloud Logging is insufficient, and the team needs the ability to perform complex SQL analysis on the historical log data. What should you configure?
 
-A. Create a Log Router sink in Cloud Logging with BigQuery as the destination.
+    A. Create a Log Router sink in Cloud Logging with BigQuery as the destination.
 B. Create a Log Router sink in Cloud Logging with Cloud Storage as the destination.
 C. Manually download logs as CSV files and upload them to BigQuery every week.
 D. Increase the retention period of the `_Default` log bucket in Cloud Logging to 3 years.
@@ -188,7 +188,7 @@ D. Increase the retention period of the `_Default` log bucket in Cloud Logging t
 You have an unmanaged Compute Engine instance running an Apache web server and a custom Java application. You need to collect standard system metrics (CPU, memory, disk I/O) as well as the custom Apache application logs, and send all this telemetry to Google Cloud Observability. Which agent should you install on the virtual machine?
 
 A. Google Cloud Managed Service for Prometheus
-B. The Ops Agent
+    B. The Ops Agent
 C. The standalone Cloud Logging agent (`google-fluentd`)
 D. The standalone Cloud Monitoring agent (`collectd`)
 
@@ -196,14 +196,14 @@ D. The standalone Cloud Monitoring agent (`collectd`)
 You grant the `roles/viewer` IAM role to a user at the Google Cloud Organization level. Later, another administrator grants the same user the `roles/editor` role on a specific Project within that organization. According to Google Cloud IAM policy inheritance rules, what level of access does the user have on that specific Project?
 
 A. Viewer only, because Organization-level policies are more restrictive and always override Project-level policies.
-B. Editor, because IAM policies allow for the union of all granted permissions in the hierarchy.
+    B. Editor, because IAM policies allow for the union of all granted permissions in the hierarchy.
 C. No access, because the conflicting roles cause an IAM denial state.
 D. Editor only for resources created after the project role was granted.
 
 ## Question 26
 You have a Compute Engine VM running an application that needs to upload files to a specific Cloud Storage bucket (`my-upload-bucket`). Following the principle of least privilege, how should you configure the identity and permissions for this VM?
 
-A. Create a custom service account, grant it `roles/storage.objectAdmin` on the bucket, and attach the service account to the VM.
+    A. Create a custom service account, grant it `roles/storage.objectAdmin` on the bucket, and attach the service account to the VM.
 B. Leave the VM using the default Compute Engine service account and grant the bucket `roles/storage.admin`.
 C. Generate a service account JSON key, store it locally on the VM's file system, and configure the application to authenticate using the key.
 D. Grant the `allUsers` principal the `roles/storage.objectCreator` role on the bucket to allow any VM to upload.
@@ -212,7 +212,7 @@ D. Grant the `allUsers` principal the `roles/storage.objectCreator` role on the 
 A developer needs temporary administrative access to run a Terraform script that provisions complex networking resources in a project. Instead of downloading a highly privileged Service Account JSON key to their local machine—which poses a security risk—what is the most secure, Google Cloud-native approach?
 
 A. Ask the developer to log in using the Google Workspace super admin account.
-B. Use Service Account impersonation by granting the developer the `roles/iam.serviceAccountTokenCreator` role on the target service account.
+    B. Use Service Account impersonation by granting the developer the `roles/iam.serviceAccountTokenCreator` role on the target service account.
 C. Create a temporary standard user account, share the password, and delete the account afterward.
 D. Create a JSON key, but enforce a policy that deletes it immediately after the script finishes.
 
@@ -221,14 +221,14 @@ You are running an application in an on-premises Kubernetes cluster. The applica
 
 A. Establish a Cloud VPN and rely on internal IP addresses for authentication.
 B. Create a service account JSON key, encrypt it using Cloud KMS, and store it in the on-premises cluster's secrets manager.
-C. Configure Workload Identity Federation to allow the on-premises identity provider to impersonate a Google Cloud service account.
+    C. Configure Workload Identity Federation to allow the on-premises identity provider to impersonate a Google Cloud service account.
 D. Sync the on-premises Active Directory with Cloud Identity using Google Cloud Directory Sync (GCDS).
 
 ## Question 29
 You are building an automated pipeline that invokes a custom Cloud Run service. The Cloud Run service requires authentication and does not allow unauthenticated invocations. You need to securely authenticate a request originating from a Compute Engine VM to the Cloud Run service. What type of token must the application running on the VM request from the metadata server to successfully authenticate?
 
 A. An OAuth 2.0 Access Token
-B. An Identity (OIDC) Token
+    B. An Identity (OIDC) Token
 C. A SAML assertion
 D. A refresh token
 
@@ -237,7 +237,7 @@ You manage a GKE Standard cluster. One specific Pod in the cluster runs a backen
 
 A. Attach a service account with Cloud SQL access to the underlying GKE nodes.
 B. Create a Kubernetes Secret containing a GCP Service Account JSON key and mount it exclusively to the specific Pod.
-C. Configure GKE Workload Identity, bind the Kubernetes Service Account used by the Pod to a Google Cloud Service Account, and grant the Google Cloud SA access to Cloud SQL.
+    C. Configure GKE Workload Identity, bind the Kubernetes Service Account used by the Pod to a Google Cloud Service Account, and grant the Google Cloud SA access to Cloud SQL.
 D. Use a VPC firewall rule to block the IP addresses of all unauthorized Pods from reaching the database.
 
 ---
