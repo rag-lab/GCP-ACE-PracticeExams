@@ -1,23 +1,24 @@
+❌ Error
 
 Google Cloud Associate Cloud Engineer - Practice Exam 14
 Question 1
 Your company wants to ensure that no developer can create external IP addresses for Compute Engine instances in their specific development project. Which Google Cloud feature should you use to enforce this restriction across the entire project?
-A. IAM roles
+❌ Error    A. IAM roles
 B. VPC Firewall rules
-C. Organization Policies
+    C. Organization Policies
 D. Resource Quotas
 
 Question 2
 Your organization is migrating to Google Cloud and wants to centrally manage user authentication and group memberships. You already use an on-premises Active Directory (AD). What is the recommended approach to sync your AD users and groups to Google Cloud Identity?
 A. Export users from AD to a CSV file and import them into Cloud Identity manually every week.
-B. Use Google Cloud Directory Sync (GCDS) to synchronize AD with Cloud Identity.
+    B. Use Google Cloud Directory Sync (GCDS) to synchronize AD with Cloud Identity.
 C. Create a script using the Admin SDK API to replicate users to IAM directly.
-D. Set up Identity-Aware Proxy (IAP) to directly authenticate users against the on-premises AD.
+❌ Error    D. Set up Identity-Aware Proxy (IAP) to directly authenticate users against the on-premises AD.
 
 Question 3
 You have configured a billing budget in Google Cloud to monitor costs for a specific project. You want to receive a notification in a Slack channel whenever the cost exceeds 90% of the budget. What should you configure?
 A. A Cloud Monitoring alert policy on the billing export dataset in BigQuery.
-B. A budget alert connected to a Pub/Sub topic, and a Cloud Run function to forward the message to Slack.
+    B. A budget alert connected to a Pub/Sub topic, and a Cloud Run function to forward the message to Slack.
 C. A budget alert that directly sends an email to the Slack channel's generic email address.
 D. A custom log-based metric in Cloud Logging to trigger a notification when billing logs indicate the budget is exceeded.
 
@@ -25,13 +26,13 @@ Question 4
 You are trying to deploy a new Compute Engine virtual machine with a specific GPU type in the us-central1-a zone, but the deployment fails with a QUOTA_EXCEEDED error. What is the first step you should take to resolve this?
 A. Upgrade your billing account to a premium support plan.
 B. Change the machine type of the VM to a smaller shape.
-C. Go to the Quotas page in the Google Cloud console and request a limit increase for the specific GPU quota in that region.
+    C. Go to the Quotas page in the Google Cloud console and request a limit increase for the specific GPU quota in that region.
 D. Delete other unused resources in the project to free up GPU capacity.
 
 Question 5
 As a cloud administrator, you need to find all Cloud Storage buckets across your entire Google Cloud organization that have public read access enabled. The organization contains hundreds of projects. What is the most efficient way to gather this information?
 A. Write a shell script to loop through every project and execute gcloud storage ls --list-acl on each bucket.
-B. Use Cloud Asset Inventory to search for IAM policies containing the allUsers or allAuthenticatedUsers members with the roles/storage.objectViewer role.
+    B. Use Cloud Asset Inventory to search for IAM policies containing the allUsers or allAuthenticatedUsers members with the roles/storage.objectViewer role.
 C. Query the Cloud Logging sinks in each project for storage access logs, filtering by unauthenticated users.
 D. Configure Security Command Center's Event Threat Detection to block public access automatically across all buckets.
 
@@ -39,33 +40,33 @@ Question 6
 The finance team wants to build custom dashboards using Looker to analyze Google Cloud spending down to the specific resource level on a daily basis. How should you provide them with this data?
 A. Grant the finance team the Billing Account Viewer role so they can view the Billing Reports in the console.
 B. Export billing data to a Cloud Storage bucket as a CSV file and schedule a daily import to Looker.
-C. Configure a Cloud Billing export to a BigQuery dataset and connect Looker to BigQuery.
+    C. Configure a Cloud Billing export to a BigQuery dataset and connect Looker to BigQuery.
 D. Create a custom dashboard in Cloud Monitoring and share it with the finance team.
 
 Question 7
 You are migrating a monolithic, stateful legacy application to Google Cloud. The application requires direct access to a block storage device and runs a custom Linux kernel module. Which compute option is the most appropriate for this workload?
 A. Google Kubernetes Engine (GKE)
 B. Cloud Run
-C. Compute Engine
+    C. Compute Engine
 D. Cloud Run functions
 
 Question 8
 You manage an autoscaled Managed Instance Group (MIG) behind an external Application Load Balancer. During traffic spikes, the MIG successfully scales up, but the new instances take 5 to 7 minutes to start serving traffic because they must download large configuration files and install software on boot. How can you most effectively reduce the time it takes for new instances to become ready?
 A. Increase the maximum number of instances in the autoscaling policy.
-B. Create a custom machine image that already includes the required configuration files and software, and update the instance template to use this image.
+    B. Create a custom machine image that already includes the required configuration files and software, and update the instance template to use this image.
 C. Use a persistent disk snapshot to restore the configuration files on boot during the startup script execution.
 D. Change the autoscaling metric from CPU utilization to HTTP load balancing capacity to trigger scaling earlier.
 
 Question 9
 Your development team wants to deploy a containerized application to Google Kubernetes Engine (GKE). They do not want to manage underlying compute nodes, OS upgrades, or cluster capacity planning. They only want to pay for the CPU and memory requested by their Pods. Which GKE deployment mode should they choose?
 A. GKE Standard cluster with Node Auto-Provisioning enabled.
-B. GKE Autopilot.
+    B. GKE Autopilot.
 C. Cloud Run.
 D. GKE Standard regional cluster.
 
 Question 10
 You need to store millions of archived compliance documents. These documents are rarely accessed (expected to be accessed less than once a year). However, when they are requested during an audit, the files must be retrieved instantly without any delayed recovery time. Which storage solution should you choose to minimize costs?
-A. Cloud Storage Archive storage class
+    A. Cloud Storage Archive storage class
 B. Cloud Storage Coldline storage class
 C. Cloud Storage Standard storage class
 D. Cloud Storage Dual-region bucket with Autoclass enabled
@@ -73,14 +74,14 @@ D. Cloud Storage Dual-region bucket with Autoclass enabled
 Question 11
 You are building a globally distributed gaming leaderboard application. You need a fully managed relational database that provides strong consistency across multiple regions and can scale to handle massive transaction volumes seamlessly. Which database service should you choose?
 A. Cloud SQL for PostgreSQL
-B. Cloud Spanner
+    B. Cloud Spanner
 C. Firestore
 D. Cloud Bigtable
 
 Question 12
 You have 50 TB of analytical data stored in an on-premises Hadoop cluster. You need to migrate this data to a Google Cloud Storage bucket over your dedicated 10 Gbps Cloud Interconnect connection. What is the most reliable and efficient way to perform this migration?
 A. Use the gcloud storage cp command in a bash script running in a loop.
-B. Use Storage Transfer Service for on-premises data.
+    B. Use Storage Transfer Service for on-premises data.
 C. Use BigQuery Data Transfer Service.
 D. Compress the data into a single ZIP file and upload it via the Google Cloud Console.
 
@@ -88,41 +89,41 @@ Question 13
 You are creating a custom mode Virtual Private Cloud (VPC) network. You have created a subnet in the us-west1 region and another subnet in the europe-west1 region. Can resources in these two subnets communicate with each other using internal IP addresses?
 A. No, subnets in different regions cannot communicate internally.
 B. Yes, but you must set up VPC Network Peering between the two regions.
-C. Yes, global routing allows resources in the same VPC to communicate across regions internally by default.
+    C. Yes, global routing allows resources in the same VPC to communicate across regions internally by default.
 D. Yes, but you must first configure a Cloud VPN tunnel between the regions.
 
 Question 14
 You have an application running on Compute Engine instances with the network tag web-server. You want to allow incoming HTTP traffic (port 80) only to these instances from the public internet. Using Cloud Next Generation Firewall (Cloud NGFW) policies or VPC firewall rules, how should you configure this?
-A. Ingress rule, source IP ranges 0.0.0.0/0, target tags web-server, allow tcp:80.
+    A. Ingress rule, source IP ranges 0.0.0.0/0, target tags web-server, allow tcp:80.
 B. Egress rule, destination IP ranges 0.0.0.0/0, target tags web-server, allow tcp:80.
 C. Ingress rule, source IP ranges 0.0.0.0/0, target service account assigned to the VMs, allow udp:80.
 D. Ingress rule, source tags web-server, destination IP ranges 0.0.0.0/0, allow tcp:80.
 
 Question 15
 Your team uses Terraform to deploy Google Cloud infrastructure. Multiple engineers work on the same Terraform configuration. To prevent conflicts and state corruption when multiple engineers attempt to run terraform apply simultaneously, what is the best practice?
-A. Store the terraform.tfstate file in a Git repository and rely on Git merge conflict resolution.
+❌ Error    A. Store the terraform.tfstate file in a Git repository and rely on Git merge conflict resolution.
 B. Use a local state file and have engineers communicate on Slack before applying changes.
-C. Configure a Cloud Storage bucket as the remote backend for Terraform to enable state locking.
+    C. Configure a Cloud Storage bucket as the remote backend for Terraform to enable state locking.
 D. Run Terraform apply operations sequentially using a Cloud Run function triggered by Pub/Sub.
 
 Question 16
 You need to create a point-in-time backup of an attached zonal Persistent Disk used by a Compute Engine instance. The disk contains critical database files. What should you do?
 A. Create a custom machine image of the instance.
-B. Create a snapshot of the Persistent Disk.
+    B. Create a snapshot of the Persistent Disk.
 C. Export the disk directly to Cloud Storage.
 D. Create a local SSD and copy the files over.
 
 Question 17
 You have a GKE Standard cluster. One of your Deployments requires specific hardware (GPUs) to process workloads. You have created a dedicated node pool with GPUs attached. How can you ensure that only the Pods from this specific Deployment are scheduled onto the GPU node pool, and other regular Pods are kept away from it?
 A. Use a DaemonSet for the GPU pods and a standard Deployment for the rest.
-B. Apply taints to the GPU node pool and add corresponding tolerations to the GPU Pods' spec.
+    B. Apply taints to the GPU node pool and add corresponding tolerations to the GPU Pods' spec.
 C. Use Horizontal Pod Autoscaling to scale the GPU nodes based on metric utilization.
 D. Configure Node Auto-provisioning to automatically attach GPUs when requested.
 
 Question 18
 You have deployed a new revision of a Cloud Run service that contains a major update. Before routing all user traffic to this new revision, you want to send exactly 10% of the traffic to the new revision and keep 90% on the old revision to monitor for errors. What should you do?
 A. Create a new Cloud Run service for the new version and use an external Application Load Balancer to split traffic.
-B. Use the Google Cloud console or gcloud to update the traffic splitting configuration of the service to 90% for the old revision and 10% for the new revision.
+    B. Use the Google Cloud console or gcloud to update the traffic splitting configuration of the service to 90% for the old revision and 10% for the new revision.
 C. Configure a blue/green deployment pipeline using Cloud Build to automatically split the traffic based on user cookies.
 D. Deploy an API Gateway in front of Cloud Run and configure quota limits.
 
@@ -131,18 +132,18 @@ You store daily log files in a Cloud Storage Standard bucket. These logs are fre
 A. Write a Cloud Run function triggered by Eventarc to move files older than 30 days to Coldline, and delete files older than 365 days.
 B. Create a Cloud Storage lifecycle rule to transition objects to Nearline storage after 30 days, and another rule to delete objects after 365 days.
 C. Set up a daily cron job on a Compute Engine instance to use gcloud storage to manage the file movements and deletions.
-D. Create a Cloud Storage lifecycle rule to transition objects to Archive storage after 30 days, and another rule to delete objects after 365 days.
+    D. Create a Cloud Storage lifecycle rule to transition objects to Archive storage after 30 days, and another rule to delete objects after 365 days.
 
 Question 20
 You are managing a critical Cloud Spanner database. A developer accidentally dropped a crucial table, and you need to restore the database to its exact state from 4 hours ago. What is the best way to accomplish this?
-A. Use Spanner's Point-in-Time Recovery (PITR) feature to query or restore the database to the specific timestamp.
+    A. Use Spanner's Point-in-Time Recovery (PITR) feature to query or restore the database to the specific timestamp.
 B. Restore from the most recent daily on-demand backup.
 C. Contact Google Cloud Support to recover the dropped table from the backend storage.
 D. Re-import the data from a Cloud Storage export created last week and manually apply transaction logs.
 
 Question 21
 You have a Compute Engine instance acting as a bastion host. It currently has an ephemeral external IP address. You need to ensure the external IP address does not change if the instance is restarted. What should you do?
-A. Promote the ephemeral external IP address to a static external IP address.
+    A. Promote the ephemeral external IP address to a static external IP address.
 B. Create a NAT gateway to assign a static internal IP to the instance.
 C. Change the subnet's IP range to a static CIDR block.
 D. Configure a static route in the VPC network pointing to the instance.
@@ -150,42 +151,42 @@ D. Configure a static route in the VPC network pointing to the instance.
 Question 22
 You need to monitor the memory utilization of your Compute Engine virtual machines. You notice that CPU utilization is available in Cloud Monitoring by default, but memory utilization is missing. How do you resolve this?
 A. Enable the Cloud Monitoring API in the project settings.
-B. Install and configure the Ops Agent on the virtual machines.
+    B. Install and configure the Ops Agent on the virtual machines.
 C. Create a custom log-based metric for memory utilization.
 D. Update the instances' service account to include the Monitoring Metric Writer role.
 
 Question 23
 Your security team requires that all VPC Flow Logs and Firewall Rule Logging data be retained for 3 years. Furthermore, the team needs to perform complex, interactive analytical queries on this data using standard SQL syntax. How should you configure Cloud Logging to meet these requirements in the most cost-effective and performant way?
 A. Create a log sink at the organization level with a destination of a Cloud Storage Archive bucket.
-B. Create a log sink at the project level with a destination of a BigQuery dataset configured with a 3-year partition expiration.
+    B. Create a log sink at the project level with a destination of a BigQuery dataset configured with a 3-year partition expiration.
 C. Enable Log Analytics on the default _Default log bucket and extend the retention period to 3 years.
 D. Export the logs to a Pub/Sub topic and use a Dataflow pipeline to stream them into a Cloud SQL database.
 
 Question 24
 An application running on a Compute Engine instance writes custom application logs to a local text file at /var/log/myapp.log. You need these logs to appear in Cloud Logging so you can create log-based metrics and alert on specific errors. What should you do?
 A. Write a cron job script to continuously upload the log file to Cloud Storage, and use Cloud Run functions to parse it into Cloud Logging.
-B. Install the Ops Agent on the VM and configure it with a custom file receiver for /var/log/myapp.log.
+    B. Install the Ops Agent on the VM and configure it with a custom file receiver for /var/log/myapp.log.
 C. Mount a Filestore volume to the /var/log directory and configure Cloud Logging to read directly from Filestore.
 D. Modify the application code to print logs directly to standard output (stdout) and standard error (stderr) so they are automatically captured without an agent.
 
 Question 25
 A new team member needs the ability to list Compute Engine instances and read their configurations across all projects within a specific folder named "Development". What is the best way to grant this access while adhering to the principle of least privilege?
 A. Grant the user the Compute Viewer role at the Organization level.
-B. Grant the user the Compute Viewer role at the Folder level for the "Development" folder.
+    B. Grant the user the Compute Viewer role at the Folder level for the "Development" folder.
 C. Grant the user the Project Viewer role on each project individually.
 D. Create a custom role with compute.instances.list and grant it at the billing account level.
 
 Question 26
 You created a custom IAM role to allow developers to perform a specific set of actions on Cloud Storage buckets. Several months later, Google Cloud introduces new features for Cloud Storage, and you want to add the new permissions to your custom role. What should you do?
 A. Create a new custom role with the new permissions and delete the old one.
-B. Edit the existing custom role and add the new permissions to it.
+    B. Edit the existing custom role and add the new permissions to it.
 C. Ask developers to use a Google-managed role instead, as custom roles cannot be updated once created.
 D. Use the Google Cloud CLI gcloud iam roles copy command to duplicate the role with updates.
 
 Question 27
 Your application running on a Compute Engine VM needs to read files from a Cloud Storage bucket. Which security best practice should you follow to grant this permission?
 A. Generate a service account key (JSON file), store it on the VM, and configure the application to use it using the GOOGLE_APPLICATION_CREDENTIALS environment variable.
-B. Attach a custom service account to the VM instance and grant that service account the Storage Object Viewer role on the bucket.
+    B. Attach a custom service account to the VM instance and grant that service account the Storage Object Viewer role on the bucket.
 C. Grant the allAuthenticatedUsers group the Storage Object Viewer role on the bucket.
 D. Use the default compute service account and grant it the Project Owner role.
 
@@ -193,21 +194,21 @@ Question 28
 You have an application running on an on-premises server that needs to access a Google Cloud Pub/Sub topic. You want to avoid downloading and managing long-lived service account keys due to security risks. Which Google Cloud feature should you use?
 A. Identity-Aware Proxy (IAP)
 B. OS Login
-C. Workload Identity Federation
+    C. Workload Identity Federation
 D. Cloud VPN
 
 Question 29
 You have a pod running in a GKE cluster that needs to interact with the Cloud SQL Admin API. You want to follow the principle of least privilege and ensure that only this specific pod gets access, without affecting other pods on the same node. What is the recommended approach?
 A. Attach a service account to the GKE node pool with the necessary permissions.
-B. Export a service account key and store it as a Kubernetes Secret, then mount it to the pod.
-C. Configure GKE Workload Identity to bind a Kubernetes Service Account to a Google Cloud Service Account.
+❌ Error    B. Export a service account key and store it as a Kubernetes Secret, then mount it to the pod.
+    C. Configure GKE Workload Identity to bind a Kubernetes Service Account to a Google Cloud Service Account.
 D. Use Cloud NAT to map the pod's IP address to a static external IP and whitelist it in Cloud SQL.
 
 Question 30
 A developer occasionally needs temporary, elevated privileges to perform administrative tasks via the Google Cloud CLI. Your security policy prohibits downloading or distributing long-lived service account keys. What is the most secure way to grant this access?
 A. Have the developer share their user account credentials with a system administrator who performs the task.
 B. Provide the developer with a service account key that has elevated privileges and instruct them to delete the key immediately after use.
-C. Allow the developer's user account to impersonate a privileged service account by granting them the Service Account Token Creator role on that service account.
+    C. Allow the developer's user account to impersonate a privileged service account by granting them the Service Account Token Creator role on that service account.
 D. Temporarily bind the Project Owner role to the developer's user account in IAM and remove it manually later.
 
 Answer Key and Explanations

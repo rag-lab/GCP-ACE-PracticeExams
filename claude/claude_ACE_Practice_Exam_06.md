@@ -1,6 +1,6 @@
 # Google Cloud Associate Cloud Engineer
 # Practice Exam 01
-
+❌ Error
 ---
 
 **Total Questions:** 20  
@@ -32,7 +32,7 @@ Your organization is adopting Google Cloud and needs to create a resource hierar
 
 A. Create a single project for the entire organization and use labels to separate finance resources from other departments.
 
-B. Create an Organization node, then create separate Folders for each department (including Finance), and place department-specific projects inside their respective folders.
+    B. Create an Organization node, then create separate Folders for each department (including Finance), and place department-specific projects inside their respective folders.
 
 C. Create separate Google accounts for each department and use VPC Network Peering to connect them.
 
@@ -47,7 +47,7 @@ A developer on your team reports that an API call to the Cloud Natural Language 
 
 A. Grant the developer the `roles/serviceusage.serviceUsageAdmin` IAM role at the organization level.
 
-B. Navigate to **APIs & Services > Library** in the Google Cloud console and enable the Cloud Natural Language API for the relevant project.
+    B. Navigate to **APIs & Services > Library** in the Google Cloud console and enable the Cloud Natural Language API for the relevant project.
 
 C. Create a new service account and assign it the `roles/editor` role so the API can be accessed.
 
@@ -62,7 +62,7 @@ Your company has 500 employees managed in an existing Microsoft Active Directory
 
 A. Create a Cloud Identity account for each user manually, then configure SAML federation to sync passwords.
 
-B. Configure Workforce Identity Federation to connect your external identity provider (IdP) to Google Cloud, allowing users to authenticate using existing corporate credentials.
+    B. Configure Workforce Identity Federation to connect your external identity provider (IdP) to Google Cloud, allowing users to authenticate using existing corporate credentials.
 
 C. Use Google Cloud Directory Sync (GCDS) to export Google Cloud credentials into Active Directory.
 
@@ -79,7 +79,7 @@ A. Train all developers and rely on code review processes to catch any VMs with 
 
 B. Set a VPC firewall rule in every project to block all ingress traffic from the internet.
 
-C. Create an Organization Policy using the `compute.vmExternalIpAccess` constraint and set it to `Deny All` at the Organization node.
+    C. Create an Organization Policy using the `compute.vmExternalIpAccess` constraint and set it to `Deny All` at the Organization node.
 
 D. Use a Cloud Monitoring alert that notifies you when a VM is created with an external IP, and then delete the VM manually.
 
@@ -94,7 +94,7 @@ A. A Compute Engine VM instance with a startup script to launch the API server.
 
 B. A Google Kubernetes Engine (GKE) Autopilot cluster with a Deployment and a Service of type LoadBalancer.
 
-C. Cloud Run, deploying the API as a container image with automatic scaling to zero.
+    C. Cloud Run, deploying the API as a container image with automatic scaling to zero.
 
 D. A Managed Instance Group (MIG) with autoscaling configured to scale down to a minimum of 1 instance.
 
@@ -107,7 +107,7 @@ You are architecting a globally distributed web application that requires a rela
 
 A. Cloud SQL with a read replica in a second region.
 
-B. Cloud Spanner with a multi-region instance configuration.
+    B. Cloud Spanner with a multi-region instance configuration.
 
 C. Firestore in Datastore mode with multi-region replication.
 
@@ -122,7 +122,7 @@ Your application running on Compute Engine needs to store user-uploaded images t
 
 A. Store all images in a Cloud Storage bucket with the Standard storage class and manually move old files to cheaper tiers.
 
-B. Store images in a Cloud Storage bucket with the Standard storage class and configure Object Lifecycle Management rules to transition objects to Nearline after 30 days and to Coldline after 90 days.
+    B. Store images in a Cloud Storage bucket with the Standard storage class and configure Object Lifecycle Management rules to transition objects to Nearline after 30 days and to Coldline after 90 days.
 
 C. Store images in a Filestore instance and use a cron job to compress files older than 30 days.
 
@@ -139,7 +139,7 @@ A. Create a deny-all ingress rule on the database VMs. Create an allow rule for 
 
 B. Place the database VMs in a separate subnet with no internet gateway. Rely on subnet isolation for security.
 
-C. Create a firewall rule allowing ingress to the database VMs on the required port, with the target set to the database VMs' service account and the source set to the web tier VMs' service account.
+    C. Create a firewall rule allowing ingress to the database VMs on the required port, with the target set to the database VMs' service account and the source set to the web tier VMs' service account.
 
 D. Use Cloud NAT on the database subnet to prevent inbound connections while allowing outbound connections.
 
@@ -154,7 +154,7 @@ A. Provision a permanent Dataproc cluster sized for peak load and keep it runnin
 
 B. Use Cloud Dataflow with a batch pipeline, storing intermediate results in Cloud Storage.
 
-C. Create an ephemeral Dataproc cluster at job start using a workflow template or startup script, run the job, store output to Cloud Storage, and delete the cluster upon completion.
+    C. Create an ephemeral Dataproc cluster at job start using a workflow template or startup script, run the job, store output to Cloud Storage, and delete the cluster upon completion.
 
 D. Migrate the Hadoop cluster to Compute Engine VMs using Lift & Shift, keeping the same architecture as on-premises.
 
@@ -165,7 +165,7 @@ D. Migrate the Hadoop cluster to Compute Engine VMs using Lift & Shift, keeping 
 
 Your team manages infrastructure with Terraform. After upgrading a module, running `terraform plan` shows that a Cloud SQL instance will be destroyed and recreated, which would cause significant downtime. What should you do before applying the change to prevent accidental destruction?
 
-A. Add a `prevent_destroy = true` lifecycle rule to the Cloud SQL resource in the Terraform configuration.
+    A. Add a `prevent_destroy = true` lifecycle rule to the Cloud SQL resource in the Terraform configuration.
 
 B. Run `terraform destroy` first to clean up old resources, then `terraform apply`.
 
@@ -182,7 +182,7 @@ A junior engineer accidentally deleted a Compute Engine VM. The VM had a boot di
 
 A. Restore the VM from a Cloud Storage backup using `gsutil`.
 
-B. Create a new VM instance and attach the existing persistent disk as a boot disk.
+    B. Create a new VM instance and attach the existing persistent disk as a boot disk.
 
 C. Contact Google Cloud Support to undelete the VM instance.
 
@@ -197,7 +197,7 @@ Your GKE application is experiencing increased traffic. You want Kubernetes to a
 
 A. A Kubernetes `VerticalPodAutoscaler` (VPA) targeting the Deployment.
 
-B. A Kubernetes `HorizontalPodAutoscaler` (HPA) targeting the Deployment with a CPU utilization target of 70%.
+    B. A Kubernetes `HorizontalPodAutoscaler` (HPA) targeting the Deployment with a CPU utilization target of 70%.
 
 C. Modify the GKE node pool to enable cluster autoscaling with a minimum of 1 and maximum of 10 nodes.
 
@@ -212,7 +212,7 @@ You have deployed a new version of a Cloud Run service and want to test it with 
 
 A. Deploy the new version as a separate Cloud Run service and use a Cloud Load Balancer to split traffic 90/10 between the two services.
 
-B. Use Cloud Run traffic splitting by tagging the new revision and configuring traffic to allocate 10% to the new revision and 90% to the current revision.
+    B. Use Cloud Run traffic splitting by tagging the new revision and configuring traffic to allocate 10% to the new revision and 90% to the current revision.
 
 C. Deploy the new version alongside the old version in GKE and use an Istio virtual service to split traffic.
 
@@ -227,7 +227,7 @@ Your team receives an alert that a Cloud SQL instance is running out of disk spa
 
 A. Take a snapshot of the disk, delete the instance, and recreate it with a larger disk size, then restore from snapshot.
 
-B. Enable automatic storage increase on the Cloud SQL instance from the console or via `gcloud`, which expands storage online without downtime.
+    B. Enable automatic storage increase on the Cloud SQL instance from the console or via `gcloud`, which expands storage online without downtime.
 
 C. Export the Cloud SQL database to Cloud Storage, delete the instance, and import into a new larger instance.
 
@@ -242,7 +242,7 @@ You need to identify why a Compute Engine VM is showing high memory usage. You c
 
 A. Memory metrics require a paid Cloud Monitoring subscription. Upgrade to a premium tier.
 
-B. The VM does not have the Ops Agent installed. Install the Ops Agent on the VM to enable memory, disk, and process metrics collection.
+    B. The VM does not have the Ops Agent installed. Install the Ops Agent on the VM to enable memory, disk, and process metrics collection.
 
 C. Memory metrics are only available for GKE nodes, not standalone VMs.
 
@@ -259,7 +259,7 @@ A. Cloud Logging — filter logs by request ID across all services.
 
 B. Cloud Monitoring — create a dashboard with latency metrics per service.
 
-C. Cloud Trace — view distributed traces to see end-to-end latency and identify slow service calls.
+    C. Cloud Trace — view distributed traces to see end-to-end latency and identify slow service calls.
 
 D. Cloud Profiler — analyze CPU and memory usage of individual service instances.
 
@@ -274,7 +274,7 @@ A. `roles/editor`
 
 B. `roles/owner`
 
-C. `roles/viewer`
+    C. `roles/viewer`
 
 D. `roles/browser`
 
@@ -287,7 +287,7 @@ A Compute Engine VM needs to read objects from a Cloud Storage bucket in the sam
 
 A. Assign the `roles/storage.objectAdmin` role to the Compute Engine default service account at the project level.
 
-B. Create a dedicated service account, grant it the `roles/storage.objectViewer` role on the specific bucket, and attach the service account to the VM.
+    B. Create a dedicated service account, grant it the `roles/storage.objectViewer` role on the specific bucket, and attach the service account to the VM.
 
 C. Generate a service account key file, copy it to the VM, and use it in the application code to authenticate.
 
@@ -302,7 +302,7 @@ Your security team requires that all API calls to sensitive Google Cloud service
 
 A. Enable VPC Flow Logs on the relevant subnets to capture all network-level API traffic.
 
-B. In the IAM & Admin > Audit Logs section, enable `DATA_READ` and `DATA_WRITE` log types for the relevant services (e.g., Cloud Storage, BigQuery).
+    B. In the IAM & Admin > Audit Logs section, enable `DATA_READ` and `DATA_WRITE` log types for the relevant services (e.g., Cloud Storage, BigQuery).
 
 C. Install a third-party SIEM agent on all Compute Engine VMs to intercept API calls.
 
@@ -319,7 +319,7 @@ A. Mount the service account's JSON key as a Kubernetes Secret and reference it 
 
 B. Assign the `roles/pubsub.publisher` role to the GKE node pool's service account so all Pods on those nodes inherit access.
 
-C. Configure Workload Identity Federation for GKE, link a Kubernetes service account to a Google service account with the `roles/pubsub.publisher` role, and annotate the Pod with the Kubernetes service account.
+    C. Configure Workload Identity Federation for GKE, link a Kubernetes service account to a Google service account with the `roles/pubsub.publisher` role, and annotate the Pod with the Kubernetes service account.
 
 D. Use the default Compute Engine service account and grant it `roles/owner` to ensure all required APIs are accessible.
 

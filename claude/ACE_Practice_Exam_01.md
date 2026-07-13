@@ -56,9 +56,9 @@ A. Manually create each user account in the Google Admin console.
 
 B. Export user accounts to a CSV file and import them using the Admin SDK bulk upload feature.
 
-C. Configure Google Cloud Directory Sync (GCDS) to synchronize users from Active Directory to Cloud Identity automatically.
+    C. Configure Google Cloud Directory Sync (GCDS) to synchronize users from Active Directory to Cloud Identity automatically.
 
-    D. Use Workforce Identity Federation to federate the on-premises Active Directory directly with Google Cloud without creating Cloud Identity accounts.
+❌ Error    D. Use Workforce Identity Federation to federate the on-premises Active Directory directly with Google Cloud without creating Cloud Identity accounts.
 
 ---
 
@@ -82,11 +82,11 @@ D. Security Command Center with asset discovery enabled
 
 Your team needs to run a stateless web application that receives unpredictable traffic spikes. The application is packaged as a Docker container. You want automatic scaling to zero when there is no traffic, and you do not want to manage any underlying infrastructure. Which compute option is most appropriate?
 
-    A. Compute Engine Managed Instance Group with autoscaling
+❌ Error    A. Compute Engine Managed Instance Group with autoscaling
 
 B. Google Kubernetes Engine (GKE) Autopilot
 
-C. Cloud Run
+    C. Cloud Run
 
 D. Cloud Run functions
 
@@ -112,11 +112,11 @@ D. Sole-tenant node VM
 
 A startup is building a global, highly available application that requires a relational database capable of horizontal scaling, strong consistency, and multi-region writes with 99.999% availability. Which Google Cloud database service best meets these requirements?
 
-    A. Cloud SQL for PostgreSQL with read replicas in multiple regions
+ ❌ Error   A. Cloud SQL for PostgreSQL with read replicas in multiple regions
 
 B. Firestore in Native mode with multi-region configuration
 
-C. Cloud Spanner with a multi-region instance configuration
+    C. Cloud Spanner with a multi-region instance configuration
 
 D. AlloyDB for PostgreSQL with a regional cluster
 
@@ -157,13 +157,13 @@ D. Store all Terraform state files in Cloud Storage buckets and run `terraform a
 
 You are designing network connectivity for a GKE cluster. The cluster must meet these requirements: (1) nodes must not have public IP addresses, (2) workloads must be able to pull container images from Artifact Registry, and (3) workloads must reach external APIs on the internet. Which combination of features satisfies all three requirements?
 
-A. Deploy a private GKE cluster, enable Private Google Access on the subnet, and configure Cloud NAT on the subnet's Cloud Router.
+    A. Deploy a private GKE cluster, enable Private Google Access on the subnet, and configure Cloud NAT on the subnet's Cloud Router.
 
 B. Deploy a standard GKE cluster with public nodes and restrict access using firewall rules.
 
 C. Deploy a private GKE cluster and use a proxy VM with an external IP to relay all outbound traffic.
 
-    D. Deploy a private GKE cluster, configure VPC Network Peering to a DMZ VPC, and route internet traffic through it.
+❌ Error    D. Deploy a private GKE cluster, configure VPC Network Peering to a DMZ VPC, and route internet traffic through it.
 
 ---
 
@@ -202,11 +202,11 @@ D. Set a retention policy on the bucket for 90 days and enable auto-deletion.
 
 Your GKE application is experiencing intermittent latency spikes. You want to identify which specific service calls are responsible for the latency without modifying the application source code. Which Google Cloud tool should you use first?
 
-    A. Cloud Logging — filter logs for slow request entries
+❌ Error    A. Cloud Logging — filter logs for slow request entries
 
 B. Cloud Monitoring — create an alerting policy on request latency metrics
 
-C. Cloud Trace — view distributed trace waterfall to identify slow spans
+    C. Cloud Trace — view distributed trace waterfall to identify slow spans
 
 D. Cloud Profiler — analyze CPU and memory usage by function
 
